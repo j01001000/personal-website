@@ -282,3 +282,5 @@ h1, h2, h3, h4 { overflow-wrap: anywhere; }
 @media print {
   .project-links .project-link { margin-top: .15rem; }
 }
+/* Keep the face in frame when the square webcam shot is cropped to 3:2. */
+.project-image-matrix { object-position: center 80%; }
