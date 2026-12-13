@@ -272,3 +272,13 @@ h1, h2, h3, h4 { overflow-wrap: anywhere; }
 .website-page .project h3 { margin: 0 0 .75rem; color: var(--accent); font-size: 1.4rem; font-weight: 600; line-height: 1.4; }
 /* Preserve every chart axis and legend instead of cropping to the photo ratio. */
 .project-chart { aspect-ratio: auto; object-fit: contain; background: #fff; border: 1px solid var(--rule); }
+
+/* Text-only project entries (no screenshot) keep the same reading width. */
+.project ul { max-width: 46rem; }
+.website-page .project .project-meta { margin: -.4rem 0 0; color: var(--muted); font-size: .875rem; }
+.project-links { display: flex; flex-wrap: wrap; column-gap: 1.8rem; }
+.project-links .project-link { margin-top: .25rem; }
+.project-links .project-resource { margin-top: 1rem; }
+@media print {
+  .project-links .project-link { margin-top: .15rem; }
+}

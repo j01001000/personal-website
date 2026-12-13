@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Jun Hong's OpenGL computer graphics and Excel Numerov-method projects, including the harmonic oscillator, particle in a well, and particle on a hill.">
+    <meta name="description" content="Jun Hong's data science, software, computer graphics, and computational physics projects, including solar-cell measurement statistics, the Pickup Finder web app, OpenGL rendering, and Numerov-method solvers.">
     <meta name="theme-color" content="#18364e">
     <title>Projects | Jun Hong</title>
     <link rel="stylesheet" href="../resources/css/vendor/bootstrap.min.css">
@@ -35,12 +35,63 @@
     <main class="container website-page" id="main-content">
       <header class="page-header">
         <h1>Projects</h1>
-        <p class="summary">Computer graphics and numerical methods.</p>
+        <p class="summary">Data science, software engineering, computer graphics, and computational physics.</p>
       </header>
+      <section class="project-category" aria-labelledby="data-science-heading">
+        <header class="project-category-header">
+          <h2 class="project-category-title" id="data-science-heading">Data Science</h2>
+          <p class="summary">Statistical analysis in Python and R.</p>
+        </header>
+        <div class="project-list">
+          <article class="project" aria-labelledby="solar-heading">
+            <p class="project-number" aria-hidden="true">01</p>
+            <h3 id="solar-heading">Solar Cell Measurement Reproducibility</h3>
+            <p class="project-meta">Experimental Physics Lab, CU Boulder &middot; 2026</p>
+            <ul>
+              <li>Tested whether two lab teams measure the same perovskite solar-cell pixel alike, as statistics lead on a team of three, using 2,560 current&ndash;voltage scans from a class HDF5 dataset.</li>
+              <li>Analyzed 131 same-pixel pairs in Python (NumPy, pandas, SciPy): Bland&ndash;Altman limits, cell-level bootstrap, Wilcoxon and Kruskal&ndash;Wallis tests, and an ANOVA variance split.</li>
+              <li>Found no consistent team bias, but a typical 22% gap (two-thirds of a first week&rsquo;s degradation), with 42% of its variance shared cell-wide; reported to national-lab researchers.</li>
+            </ul>
+          </article>
+          <article class="project" aria-labelledby="test-scores-heading">
+            <p class="project-number" aria-hidden="true">02</p>
+            <h3 id="test-scores-heading">Colorado High School Test Score Analysis</h3>
+            <p class="project-meta">R, tidyverse, R Markdown &middot; 2026</p>
+            <ul>
+              <li>Bootstrapped 95% CIs showing math passing rates fell 3.6 points from 9th to 10th grade.</li>
+              <li>Trained a regression on 2012 data that predicted 2013 math passing rates (RMSE 6.7 points).</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="project-category" aria-labelledby="software-heading">
+        <header class="project-category-header">
+          <h2 class="project-category-title" id="software-heading">Software Engineering</h2>
+          <p class="summary">A team-built web application.</p>
+        </header>
+        <div class="project-list">
+          <article class="project" aria-labelledby="pickup-heading">
+            <p class="project-number" aria-hidden="true">01</p>
+            <h3 id="pickup-heading">Pickup Finder</h3>
+            <p class="project-meta">Team of six &middot; 2026</p>
+            <ul>
+              <li>Built the games back end of a pickup-sports web app &mdash; Firestore data model, security rules, and queries to host, join, and filter games by sport, time, and location.</li>
+              <li>Turned post-game peer ratings into a smoothed sportsmanship score that ranks recommended games, and added a &ldquo;Find me a game&rdquo; assistant that uses the Claude API.</li>
+              <li>Built a Dockerized Node.js alert server and managed the team&rsquo;s automated tests.</li>
+            </ul>
+            <div class="project-links">
+              <a class="project-resource" href="https://github.com/TcDouble/Pickup-Finder">View Pickup Finder source on GitHub</a>
+              <a class="project-resource" href="https://pickup-finder.onrender.com">Open the live Pickup Finder app</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
       <section class="project-category" aria-labelledby="opengl-heading">
         <header class="project-category-header">
-          <h2 class="project-category-title" id="opengl-heading">OpenGL Projects</h2>
-          <p class="summary">Computer Graphics</p>
+          <h2 class="project-category-title" id="opengl-heading">Computer Graphics</h2>
+          <p class="summary">OpenGL and OpenCL rendering and simulation, 2025&ndash;2026.</p>
           <a class="project-link" href="https://github.com/j01001000/computer-graphics">github.com/j01001000/computer-graphics</a>
         </header>
         <div class="project-list">
@@ -101,15 +152,30 @@
               </div>
             </div>
           </article>
+          <article class="project" aria-labelledby="matrix-heading">
+            <p class="project-number" aria-hidden="true">04</p>
+            <h3 id="matrix-heading">&ldquo;Matrix&rdquo; webcam filter</h3>
+            <p>Added a &ldquo;Matrix&rdquo; filter to a real-time OpenGL webcam pipeline &mdash; a GLSL shader that blends Sobel edges with procedurally drawn glyphs falling in columns at random speeds.</p>
+          </article>
         </div>
       </section>
 
       <section class="project-category" aria-labelledby="excel-heading">
         <header class="project-category-header">
-          <h2 class="project-category-title" id="excel-heading">Excel Assignments</h2>
-          <p class="summary">Applications of Numerov method to one-dimensional quantum systems in Excel.</p>
+          <h2 class="project-category-title" id="excel-heading">Computational Molecular Physics</h2>
+          <p class="summary">Graduate Molecular Physics, CU Boulder, 2026: electronic-structure calculations in Gaussian 16 and a Numerov shooting solver in Excel for one-dimensional quantum systems.</p>
         </header>
         <div class="project-list">
+          <article class="project" aria-labelledby="gaussian-heading">
+            <p class="project-number" aria-hidden="true">01</p>
+            <h3 id="gaussian-heading">Electronic-structure calculations</h3>
+            <p>Used Gaussian 16 (HF, B3LYP, CCSD(T)) over SSH for Li&ndash;Na ionization energies (within 0.2&nbsp;eV of experiment), N<sub>2</sub>/O<sub>2</sub>/F<sub>2</sub> bonds, H<sub>2</sub>O frequencies, and an H&nbsp;+&nbsp;H<sub>2</sub> energy surface.</p>
+          </article>
+          <article class="project" aria-labelledby="numerov-heading">
+            <p class="project-number" aria-hidden="true">02</p>
+            <h3 id="numerov-heading">Numerov shooting solver</h3>
+            <p>Built a Numerov shooting solver in Excel for 1D Schr&ouml;dinger bound states (quartic-oscillator ground state to 10 digits) and used it to test WKB energies and connection formulas. The three systems below were solved with it.</p>
+          </article>
           <article class="project" aria-labelledby="sho-heading">
             <div class="row g-4 align-items-center">
               <div class="col-12 col-lg-5">
@@ -122,7 +188,7 @@
                 </figure>
               </div>
               <div class="col-12 col-lg-7">
-                <p class="project-number" aria-hidden="true">01</p>
+                <p class="project-number" aria-hidden="true">03</p>
                 <h3 id="sho-heading">Simple Harmonic Oscillator</h3>
                 <p>Studied the simple harmonic oscillator using the Numerov method in Excel, plotting a normalized wavefunction alongside the quadratic potential.</p>
                 <a class="project-resource" href="../resources/img/Numerov/SHO_E0.png">View full-size oscillator chart</a>
@@ -141,7 +207,7 @@
                 </figure>
               </div>
               <div class="col-12 col-lg-7">
-                <p class="project-number" aria-hidden="true">02</p>
+                <p class="project-number" aria-hidden="true">04</p>
                 <h3 id="piw-heading">Particle in a Well</h3>
                 <p>Explored a particle in a finite potential well with the Numerov method in Excel. The chart shows an oscillating wavefunction inside the well and decaying tails outside.</p>
                 <a class="project-resource" href="../resources/img/Numerov/PIW_E3.png">View full-size potential-well chart</a>
@@ -160,7 +226,7 @@
                 </figure>
               </div>
               <div class="col-12 col-lg-7">
-                <p class="project-number" aria-hidden="true">03</p>
+                <p class="project-number" aria-hidden="true">05</p>
                 <h3 id="pih-heading">Particle on a Hill</h3>
                 <p>Solved the wavefunction of a particle on a linear potential using the Numerov method and WKB approximations in Excel. WKB approximations are good except near the classical turning points.</p>
                 <a class="project-resource" href="../resources/img/Numerov/PIH_WKB.png">View full-size WKB comparison chart</a>
