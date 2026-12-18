@@ -156,7 +156,6 @@ h1, h2, h3, h4 { overflow-wrap: anywhere; }
 .about-grid p + p, .content-section p + p { margin-top: .7rem; }
 .contact-section { border-top: 1px solid var(--rule); padding-top: 1.5rem; }
 .home-intro + .contact-section { border-top: 0; }
-.intro-detail { margin-top: 1rem; }
 /* Move the crop window 100px left; stop at the photo edge on narrow layouts. */
 .intro-image { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: min(0px, calc(50% + 100px)) center; }
 .project-list { margin-top: 2rem; }
