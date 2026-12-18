@@ -1,5 +1,7 @@
 # Jun Hong's personal website
 
+**Live site:** [j01001000.github.io/personal-website](https://j01001000.github.io/personal-website/)
+
 Four connected pages introduce my background, hobbies, computer graphics and
 Excel projects, and experience. The resume is written in HTML and includes a
 downloadable PDF.
