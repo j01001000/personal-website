@@ -154,7 +154,7 @@ h1, h2, h3, h4 { overflow-wrap: anywhere; }
 .about-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 2rem; }
 .about-grid article { border-top: 1px solid var(--rule); padding-top: 1.5rem; }
 .about-grid p + p, .content-section p + p { margin-top: .7rem; }
-.contact-section { border-top: 1px solid var(--rule); padding-top: 1.5rem; }
+.contact-section, .interests-section { border-top: 1px solid var(--rule); padding-top: 1.5rem; }
 .home-intro + .contact-section { border-top: 0; }
 .intro-detail { margin-top: 1rem; }
 /* Move the crop window 100px left; stop at the photo edge on narrow layouts. */
