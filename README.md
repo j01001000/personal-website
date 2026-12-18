@@ -12,3 +12,6 @@ For GitHub Pages, publish from the `main` branch and the `/ (root)` folder.
 
 The site uses compressed WebP images with original JPEG/PNG fallbacks.
 Bootstrap's license and source records are in the vendor directories.
+
+The Lab 4 calendar was taken off the site in December 2026. Its code is kept
+on the `archive/calendar` branch.
