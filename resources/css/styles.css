@@ -282,5 +282,7 @@ h1, h2, h3, h4 { overflow-wrap: anywhere; }
 @media print {
   .project-links .project-link { margin-top: .15rem; }
 }
-/* Keep the face in frame when the square webcam shot is cropped to 3:2. */
+/* Keep the face in frame when the square webcam shot is cropped (now as the 16:9 video poster). */
 .project-image-matrix { object-position: center 80%; }
+/* Demo videos: 16:9 like the recordings; the project screenshot is the poster until play. */
+.project-video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: #000; }
